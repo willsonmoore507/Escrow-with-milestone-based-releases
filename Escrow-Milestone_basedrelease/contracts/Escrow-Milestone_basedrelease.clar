@@ -386,7 +386,6 @@
     (ok true)
   )
 )
-
 ;; Cancel Escrow (only before funding)
 (define-public (cancel-escrow (escrow-id uint))
   (let
