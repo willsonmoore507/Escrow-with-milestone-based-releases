@@ -334,7 +334,6 @@
     (ok true)
   )
 )
-
 ;; Resolve Dispute
 (define-public (resolve-dispute
     (escrow-id uint)
