@@ -116,7 +116,6 @@
     (ok new-id)
   )
 )
-
 ;; Add Milestone
 (define-public (add-milestone
     (escrow-id uint)
