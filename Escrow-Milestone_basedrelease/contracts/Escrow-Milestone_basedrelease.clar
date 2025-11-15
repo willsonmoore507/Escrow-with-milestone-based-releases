@@ -225,7 +225,6 @@
     (ok true)
   )
 )
-
 ;; Approve Milestone
 (define-public (approve-milestone
     (escrow-id uint)
