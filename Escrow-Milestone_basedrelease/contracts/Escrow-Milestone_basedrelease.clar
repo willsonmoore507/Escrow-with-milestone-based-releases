@@ -156,7 +156,6 @@
     (ok new-milestone-id)
   )
 )
-
 ;; Fund Escrow
 (define-public (fund-escrow (escrow-id uint))
   (let
