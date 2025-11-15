@@ -74,7 +74,6 @@
 (define-private (calculate-amount (total uint) (percentage uint))
   (/ (* total percentage) u100)
 )
-
 ;; Create Escrow
 (define-public (create-escrow
     (payee principal)
